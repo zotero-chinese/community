@@ -3,10 +3,10 @@ import { defineConfig, tierPresets, type Sponsorship } from "sponsorkit";
 const customSponsors: Sponsorship[] = [
   {
     sponsor: {
-      name: "Magic For Zotero",
+      name: "placeholder",
       login: "magic",
       type: "Organization",
-      avatarUrl: "https://www.magiczotero.top/magic.svg",
+      avatarUrl: "",
     },
     monthlyDollars: 999,
     tierName: "特别赞助商",

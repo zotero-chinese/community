@@ -1,25 +1,14 @@
 {
-  "name": "zotero-chinese-sponsors",
-  "version": "0.0.0",
+  "name": "@zotero-chinese/community",
   "private": true,
-  "description": "Zotero 中文社区赞助商",
   "type": "module",
   "scripts": {
-    "dev": "sponsorkit",
-    "build": "sponsorkit"
+    "contributor": "",
+    "sponsor": "sponsorkit"
   },
-  "keywords": [],
   "author": "northword",
-  "license": "MIT",
-  "packageManager": "pnpm@10.4.1",
   "devDependencies": {
-    "sponsorkit": "^16.3.0",
-    "@types/node": "^22.13.4"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "sharp"
-    ]
+    "sponsorkit": "^19.0.0",
+    "@types/node": "^26.6.1"
   }
 }

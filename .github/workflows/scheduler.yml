@@ -11,14 +11,9 @@ jobs:
   update-sponsors:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: lts/*
-      - run: pnpm i
+      - uses: zotero-plugin-dev/workflows/setup-js@main
 
-      - name: Update sponsors
+      - name: Update data
         run: pnpm build
         env:
           SPONSORKIT_AFDIAN_USER_ID: ${{ secrets.SPONSORKIT_AFDIAN_USER_ID }}
@@ -29,7 +24,7 @@ jobs:
         with:
           author_name: github-actions[bot]
           author_email: github-actions[bot]@users.noreply.github.com
-          message: "chore: update sponsors.svg [skip ci]"
-          add: "sponsors.*"
+          message: "chore: update community data [skip ci]"
+          add: "generated"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
