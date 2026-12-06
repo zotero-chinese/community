@@ -9,8 +9,6 @@ import type { GeneratedContributor } from "../../src/contributors.ts";
 import { EMBED_QUALITY } from "./config.ts";
 import { layoutName } from "./text.ts";
 
-/** 网格列数 */
-const COLS = 10;
 /** 标题区高度 */
 const TITLE_HEIGHT = 56;
 /** 头像（含描边）下沿到名字顶部的视觉间距 */
@@ -52,6 +50,15 @@ export interface SvgVariant {
   title: boolean;
   /** 是否在头像下方渲染名字；否则只有紧密排列的头像 */
   names: boolean;
+  /**
+   * 每行头像数。
+   *
+   * - 数字：固定列数（标准版靠名字撑开宽度，需要固定列宽）；
+   * - 自动：按 `aspect` 选出最接近“目标宽高比”的列数，避免头像少时画布又窄又长。
+   */
+  cols: number | "auto";
+  /** `cols` 为 `auto` 时的目标宽高比（宽 / 高） */
+  aspect: number;
   /** 头像直径 */
   avatarSize: number;
   /** 内嵌头像的采样尺寸，约为显示直径的 1.7 倍 */
@@ -71,6 +78,8 @@ export const VARIANTS: SvgVariant[] = [
     label: "标准",
     title: true,
     names: true,
+    cols: 10,
+    aspect: 0,
     avatarSize: 88,
     embedSize: 144,
     gapX: 52,
@@ -78,11 +87,14 @@ export const VARIANTS: SvgVariant[] = [
     padding: 24,
   },
   // 紧凑：无标题无名字，只有头像紧密排列，供徽章、侧栏等狭小处使用
+  // 列数自动：宽度随人数变，但宽高比恒在 2.5 左右，不会出现“两行窄长条”
   {
     suffix: ".compact",
     label: "紧凑",
     title: false,
     names: false,
+    cols: "auto",
+    aspect: 2.5,
     avatarSize: 56,
     embedSize: 96,
     gapX: 8,
@@ -109,13 +121,39 @@ interface GridGeometry {
   gridTop: number;
 }
 
+/**
+ * 选出接近目标宽高比的列数。
+ *
+ * 遍历所有可能的行数（于是列数 = ceil(total / rows)），取画布宽高比与 `aspect`
+ * 的对数距离最小者；对数距离保证“两倍宽”与“宽度一半”被同等看待。
+ * 比在列数空间里猜更快也更准确：行数空间下每个候选都必然“最后一行不满最少”。
+ */
+function autoCols(variant: SvgVariant, total: number): number {
+  if (variant.cols !== "auto") return variant.cols;
+  const cell = variant.avatarSize + variant.gapX;
+  const rowCell = variant.avatarSize + variant.gapY;
+  let best = 1;
+  let bestDistance = Infinity;
+  for (let rows = 1; rows <= total; rows++) {
+    const cols = Math.ceil(total / rows);
+    const width = cols * cell - variant.gapX + variant.padding * 2;
+    const height = rows * rowCell - variant.gapY + variant.padding * 2;
+    const distance = Math.abs(Math.log(width / height / variant.aspect));
+    if (distance < bestDistance - 1e-9) {
+      bestDistance = distance;
+      best = cols;
+    }
+  }
+  return Math.max(1, Math.min(best, total));
+}
+
 /** 由头像尺寸与名字区高度推出画布尺寸：整体只留尾部一份 gap */
 function gridGeometry(
   variant: SvgVariant,
   total: number,
 ): GridGeometry {
-  const cols = Math.max(1, Math.min(COLS, total));
-  const rows = Math.max(1, Math.ceil(total / COLS));
+  const cols = Math.max(1, Math.min(autoCols(variant, total), total));
+  const rows = Math.max(1, Math.ceil(total / cols));
   const cellWidth = variant.avatarSize + variant.gapX;
   const cellHeight =
     variant.avatarSize + variant.gapY + (variant.names ? NAME_BLOCK : 0);
@@ -176,9 +214,9 @@ export async function renderSvg(
 
   /** 单元格左上角与水平中心：最后一行不满时整行居中 */
   function cellOrigin(index: number): { top: number; cx: number } {
-    const row = Math.floor(index / COLS);
-    const col = index % COLS;
-    const itemsInRow = Math.min(COLS, contributors.length - row * COLS);
+    const row = Math.floor(index / cols);
+    const col = index % cols;
+    const itemsInRow = Math.min(cols, contributors.length - row * cols);
     const rowOffset = ((cols - itemsInRow) * cellWidth) / 2;
     const left = variant.padding + rowOffset + col * cellWidth;
     return { top: gridTop + row * cellHeight, cx: left + r };
