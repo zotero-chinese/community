@@ -11,6 +11,9 @@ importers:
       '@types/node':
         specifier: ^26.6.1
         version: 26.6.11
+      sharp:
+        specifier: ^0.35.6
+        version: 0.35.6(@types/node@26.6.11)
       sponsorkit:
         specifier: ^19.0.0
         version: 19.0.0(@types/node@26.6.11)

@@ -6,19 +6,13 @@
 
 ## 贡献者信息
 
-感谢所有贡献者！
-
-## 赞助者信息
-
-<!-- 如果 Zoteor 中文社区帮助到了您，请考虑赞助我们： -->
-
-<!-- markdownlint-disable -->
-
-<!-- <a href="https://afdian.com/a/zotero-chinese"><img width="200" src="https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png" alt=""></a>  -->
-
-感谢您的支持！
-
-![赞助者](./generated/sponsors/sponsors.svg)
+| 仓库                          | 数据                                                                                                                                                                                                                    |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| zotero-chinese/wiki           | [json](./generated/contributors/zotero-chinese_wiki.json) · [svg](./generated/contributors/zotero-chinese_wiki.svg) · [compact](./generated/contributors/zotero-chinese_wiki.compact.svg)                               |
+| zotero-chinese/styles         | [json](./generated/contributors/zotero-chinese_styles.json) · [svg](./generated/contributors/zotero-chinese_styles.svg) · [compact](./generated/contributors/zotero-chinese_styles.compact.svg)                         |
+| zotero-chinese/zotero-plugins | [json](./generated/contributors/zotero-chinese_zotero-plugins.json) · [svg](./generated/contributors/zotero-chinese_zotero-plugins.svg) · [compact](./generated/contributors/zotero-chinese_zotero-plugins.compact.svg) |
+| l0o0/translators_CN           | [json](./generated/contributors/l0o0_translators_CN.json) · [svg](./generated/contributors/l0o0_translators_CN.svg) · [compact](./generated/contributors/l0o0_translators_CN.compact.svg)                               |
+| 全部仓库汇总                  | [json](./generated/contributors/zotero-chinese.json) · [svg](./generated/contributors/zotero-chinese.svg) · [compact](./generated/contributors/zotero-chinese.compact.svg)                                              |
 
 ## 致谢
 

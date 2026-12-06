@@ -35,6 +35,38 @@ export interface Contributor {
   avatar?: string;
 }
 
+/**
+ * 生成数据中的单条贡献者
+ *
+ * 由 `scripts/generate-contributors.ts` 生成，详见 `docs/contributors.md`。
+ */
+export interface GeneratedContributor {
+  /** 显示名：有档案记录用档案的 name，否则用 login */
+  name: string;
+  /** GitHub login */
+  github: string;
+  /** 贡献次数 */
+  contributions: number;
+  /** 头像路径，约定所有路径字段相对 `generated/` 根目录 */
+  avatar: string;
+  /** 档案 links[0] 或 https://github.com/{login} */
+  url: string;
+}
+
+/**
+ * 一份产物文件的顶层结构
+ *
+ * 由 `scripts/generate-contributors.ts` 生成，详见 `docs/contributors.md`。
+ */
+export interface GeneratedContributorsData {
+  /** "owner/name"，组织级为组织名如 "zotero-chinese" */
+  repo: string;
+  /** 生成日期（YYYY-MM-DD）。粒度为日：数据无变化则产物不变，避免空提交 */
+  generatedAt: string;
+  totalContributions: number;
+  contributors: GeneratedContributor[];
+}
+
 export const wikiContributors: Contributor[] = [
   {
     name: "Northword",

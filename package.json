@@ -3,12 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "contributor": "",
+    "contributor": "node scripts/generate-contributors.ts",
+    "build": "pnpm contributor && pnpm sponsor",
     "sponsor": "sponsorkit"
   },
   "author": "northword",
   "devDependencies": {
-    "sponsorkit": "^19.0.0",
-    "@types/node": "^26.6.1"
+    "@types/node": "^26.6.1",
+    "sharp": "^0.35.6",
+    "sponsorkit": "^19.0.0"
   }
 }

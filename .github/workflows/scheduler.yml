@@ -8,7 +8,7 @@ on:
     branches: [main]
 
 jobs:
-  update-sponsors:
+  update-data:
     runs-on: ubuntu-latest
     steps:
       - uses: zotero-plugin-dev/workflows/setup-js@main
@@ -16,6 +16,7 @@ jobs:
       - name: Update data
         run: pnpm build
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SPONSORKIT_AFDIAN_USER_ID: ${{ secrets.SPONSORKIT_AFDIAN_USER_ID }}
           SPONSORKIT_AFDIAN_TOKEN: ${{ secrets.SPONSORKIT_AFDIAN_TOKEN }}
 

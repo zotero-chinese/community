@@ -11,7 +11,7 @@ export interface CommunityMember {
   until?: string;
 }
 
-export const members = [
+export const members: CommunityMember[] = [
   {
     name: "Northword",
     github: "northword",
@@ -21,4 +21,4 @@ export const members = [
     status: "active",
     since: "2024-01-01",
   },
-] satisfies CommunityMember[];
+];
