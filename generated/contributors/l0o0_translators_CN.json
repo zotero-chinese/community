@@ -1,7 +1,7 @@
 {
   "repo": "l0o0/translators_CN",
-  "generatedAt": "2026-12-06",
-  "totalContributions": 838,
+  "generatedAt": "2026-12-09",
+  "totalContributions": 840,
   "contributors": [
     {
       "name": "jiaojiaodubai",
@@ -67,6 +67,13 @@
       "url": "https://github.com/ericCHxia"
     },
     {
+      "name": "Liu8Can",
+      "github": "Liu8Can",
+      "contributions": 2,
+      "avatar": "avatars/Liu8Can.png",
+      "url": "https://github.com/Liu8Can"
+    },
+    {
       "name": "TanGuangZhi",
       "github": "TanGuangZhi",
       "contributions": 2,
@@ -102,11 +109,11 @@
       "url": "https://github.com/Amniotic3"
     },
     {
-      "name": "Liu8Can",
-      "github": "Liu8Can",
+      "name": "MaxUaLLM",
+      "github": "MaxUaLLM",
       "contributions": 1,
-      "avatar": "avatars/Liu8Can.png",
-      "url": "https://github.com/Liu8Can"
+      "avatar": "avatars/MaxUaLLM.png",
+      "url": "https://github.com/MaxUaLLM"
     },
     {
       "name": "MuneAkira6",

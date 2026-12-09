@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese",
-  "generatedAt": "2026-12-06",
-  "totalContributions": 3207,
+  "generatedAt": "2026-12-09",
+  "totalContributions": 3212,
   "contributors": [
     {
       "name": "redleafnew",
@@ -27,7 +27,7 @@
     {
       "name": "Northword",
       "github": "northword",
-      "contributions": 423,
+      "contributions": 426,
       "avatar": "avatars/northword.png",
       "url": "https://github.com/northword"
     },
@@ -158,6 +158,13 @@
       "url": "https://github.com/wdcpclover"
     },
     {
+      "name": "Liu8Can",
+      "github": "Liu8Can",
+      "contributions": 3,
+      "avatar": "avatars/Liu8Can.png",
+      "url": "https://github.com/Liu8Can"
+    },
+    {
       "name": "RenXiaokai1999",
       "github": "RenXiaokai1999",
       "contributions": 3,
@@ -247,13 +254,6 @@
       "contributions": 2,
       "avatar": "avatars/KanoCifer.png",
       "url": "https://github.com/KanoCifer"
-    },
-    {
-      "name": "Liu8Can",
-      "github": "Liu8Can",
-      "contributions": 2,
-      "avatar": "avatars/Liu8Can.png",
-      "url": "https://github.com/Liu8Can"
     },
     {
       "name": "MXH814",
@@ -508,11 +508,11 @@
       "url": "https://github.com/Enceladus6"
     },
     {
-      "name": "EpicethY-ustc",
-      "github": "EpicethY-ustc",
+      "name": "EpicethY",
+      "github": "EpicethY",
       "contributions": 1,
-      "avatar": "avatars/EpicethY-ustc.png",
-      "url": "https://github.com/EpicethY-ustc"
+      "avatar": "avatars/EpicethY.png",
+      "url": "https://github.com/EpicethY"
     },
     {
       "name": "FanofZY",
@@ -583,6 +583,13 @@
       "contributions": 1,
       "avatar": "avatars/Maverick618.png",
       "url": "https://github.com/Maverick618"
+    },
+    {
+      "name": "MaxUaLLM",
+      "github": "MaxUaLLM",
+      "contributions": 1,
+      "avatar": "avatars/MaxUaLLM.png",
+      "url": "https://github.com/MaxUaLLM"
     },
     {
       "name": "X木林森 Z2.3",
