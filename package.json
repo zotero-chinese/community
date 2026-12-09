@@ -2,6 +2,7 @@
   "name": "@zotero-chinese/community",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "contributor": "node scripts/generate-contributors.ts",
     "build": "pnpm contributor && pnpm sponsor",
