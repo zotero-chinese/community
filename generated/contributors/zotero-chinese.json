@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese",
   "generatedAt": "2026-12-12",
-  "totalContributions": 3214,
+  "totalContributions": 3220,
   "contributors": [
     {
       "name": "redleafnew",
@@ -34,7 +34,7 @@
     {
       "name": "l0o0",
       "github": "l0o0",
-      "contributions": 324,
+      "contributions": 327,
       "avatar": "avatars/l0o0.png",
       "url": "https://github.com/l0o0"
     },
@@ -172,6 +172,13 @@
       "url": "https://github.com/RenXiaokai1999"
     },
     {
+      "name": "XinJZhou",
+      "github": "XinJZhou",
+      "contributions": 3,
+      "avatar": "avatars/XinJZhou.png",
+      "url": "https://github.com/XinJZhou"
+    },
+    {
       "name": "aoaim",
       "github": "aoaim",
       "contributions": 3,
@@ -191,13 +198,6 @@
       "contributions": 3,
       "avatar": "avatars/ericCHxia.png",
       "url": "https://github.com/ericCHxia"
-    },
-    {
-      "name": "lisontowind",
-      "github": "lisontowind",
-      "contributions": 3,
-      "avatar": "avatars/lisontowind.png",
-      "url": "https://github.com/lisontowind"
     },
     {
       "name": "occasional16",
@@ -492,6 +492,13 @@
       "contributions": 1,
       "avatar": "avatars/Creling.png",
       "url": "https://github.com/Creling"
+    },
+    {
+      "name": "DreamPerday",
+      "github": "DreamPerday",
+      "contributions": 1,
+      "avatar": "avatars/DreamPerday.png",
+      "url": "https://github.com/DreamPerday"
     },
     {
       "name": "ET06731",
@@ -949,11 +956,25 @@
       "url": "https://github.com/menyoung"
     },
     {
+      "name": "mjthoraval",
+      "github": "mjthoraval",
+      "contributions": 1,
+      "avatar": "avatars/mjthoraval.png",
+      "url": "https://github.com/mjthoraval"
+    },
+    {
       "name": "occasional15",
       "github": "occasional15",
       "contributions": 1,
       "avatar": "avatars/occasional15.png",
       "url": "https://github.com/occasional15"
+    },
+    {
+      "name": "phoenix8701-ctrl",
+      "github": "phoenix8701-ctrl",
+      "contributions": 1,
+      "avatar": "avatars/phoenix8701-ctrl.png",
+      "url": "https://github.com/phoenix8701-ctrl"
     },
     {
       "name": "pumc-zhou",

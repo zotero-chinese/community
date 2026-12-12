@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese/zotero-plugins",
   "generatedAt": "2026-12-12",
-  "totalContributions": 330,
+  "totalContributions": 336,
   "contributors": [
     {
       "name": "Northword",
@@ -13,7 +13,7 @@
     {
       "name": "l0o0",
       "github": "l0o0",
-      "contributions": 39,
+      "contributions": 42,
       "avatar": "avatars/l0o0.png",
       "url": "https://github.com/l0o0"
     },
@@ -32,11 +32,11 @@
       "url": "https://github.com/volatile-static"
     },
     {
-      "name": "lisontowind",
-      "github": "lisontowind",
+      "name": "XinJZhou",
+      "github": "XinJZhou",
       "contributions": 3,
-      "avatar": "avatars/lisontowind.png",
-      "url": "https://github.com/lisontowind"
+      "avatar": "avatars/XinJZhou.png",
+      "url": "https://github.com/XinJZhou"
     },
     {
       "name": "occasional16",
@@ -149,6 +149,13 @@
       "contributions": 1,
       "avatar": "avatars/Creling.png",
       "url": "https://github.com/Creling"
+    },
+    {
+      "name": "DreamPerday",
+      "github": "DreamPerday",
+      "contributions": 1,
+      "avatar": "avatars/DreamPerday.png",
+      "url": "https://github.com/DreamPerday"
     },
     {
       "name": "ET06731",
@@ -354,6 +361,13 @@
       "url": "https://github.com/menyoung"
     },
     {
+      "name": "mjthoraval",
+      "github": "mjthoraval",
+      "contributions": 1,
+      "avatar": "avatars/mjthoraval.png",
+      "url": "https://github.com/mjthoraval"
+    },
+    {
       "name": "occasional15",
       "github": "occasional15",
       "contributions": 1,
@@ -366,6 +380,13 @@
       "contributions": 1,
       "avatar": "avatars/panhaoyu.png",
       "url": "https://github.com/panhaoyu"
+    },
+    {
+      "name": "phoenix8701-ctrl",
+      "github": "phoenix8701-ctrl",
+      "contributions": 1,
+      "avatar": "avatars/phoenix8701-ctrl.png",
+      "url": "https://github.com/phoenix8701-ctrl"
     },
     {
       "name": "qiwei-ma",
