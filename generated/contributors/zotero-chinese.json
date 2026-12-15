@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese",
-  "generatedAt": "2026-12-13",
-  "totalContributions": 3223,
+  "generatedAt": "2026-12-15",
+  "totalContributions": 3225,
   "contributors": [
     {
       "name": "redleafnew",
@@ -34,7 +34,7 @@
     {
       "name": "l0o0",
       "github": "l0o0",
-      "contributions": 330,
+      "contributions": 332,
       "avatar": "avatars/l0o0.png",
       "url": "https://github.com/l0o0"
     },
@@ -1068,13 +1068,6 @@
       "url": "https://github.com/vvvastrong"
     },
     {
-      "name": "wangqian06",
-      "github": "wangqian06",
-      "contributions": 1,
-      "avatar": "avatars/wangqian06.png",
-      "url": "https://github.com/wangqian06"
-    },
-    {
       "name": "windingwind",
       "github": "windingwind",
       "contributions": 1,
@@ -1094,6 +1087,13 @@
       "contributions": 1,
       "avatar": "avatars/wrlssqi.png",
       "url": "https://github.com/wrlssqi"
+    },
+    {
+      "name": "xingyuan06",
+      "github": "xingyuan06",
+      "contributions": 1,
+      "avatar": "avatars/xingyuan06.png",
+      "url": "https://github.com/xingyuan06"
     },
     {
       "name": "xjtusjtu",
