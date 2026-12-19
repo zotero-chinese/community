@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese/styles",
-  "generatedAt": "2026-12-09",
-  "totalContributions": 1738,
+  "generatedAt": "2026-12-19",
+  "totalContributions": 1741,
   "contributors": [
     {
       "name": "redleafnew",
@@ -13,7 +13,7 @@
     {
       "name": "zepinglee",
       "github": "zepinglee",
-      "contributions": 733,
+      "contributions": 735,
       "avatar": "avatars/zepinglee.png",
       "url": "https://github.com/zepinglee"
     },
@@ -359,6 +359,13 @@
       "contributions": 1,
       "avatar": "avatars/luobo2051.png",
       "url": "https://github.com/luobo2051"
+    },
+    {
+      "name": "mt019",
+      "github": "mt019",
+      "contributions": 1,
+      "avatar": "avatars/mt019.png",
+      "url": "https://github.com/mt019"
     },
     {
       "name": "pumc-zhou",
