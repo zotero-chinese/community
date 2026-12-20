@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese/wiki",
-  "generatedAt": "2026-12-19",
-  "totalContributions": 307,
+  "generatedAt": "2026-12-20",
+  "totalContributions": 308,
   "contributors": [
     {
       "name": "Northword",
@@ -72,6 +72,13 @@
       "contributions": 2,
       "avatar": "avatars/yeah-zihan.png",
       "url": "https://github.com/yeah-zihan"
+    },
+    {
+      "name": "zepinglee",
+      "github": "zepinglee",
+      "contributions": 2,
+      "avatar": "avatars/zepinglee.png",
+      "url": "https://github.com/zepinglee"
     },
     {
       "name": "阿狸",
@@ -163,13 +170,6 @@
       "contributions": 1,
       "avatar": "avatars/windingwind.png",
       "url": "https://github.com/windingwind"
-    },
-    {
-      "name": "zepinglee",
-      "github": "zepinglee",
-      "contributions": 1,
-      "avatar": "avatars/zepinglee.png",
-      "url": "https://github.com/zepinglee"
     },
     {
       "name": "zy557",
