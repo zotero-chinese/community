@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese/styles",
-  "generatedAt": "2026-12-19",
-  "totalContributions": 1741,
+  "generatedAt": "2026-12-21",
+  "totalContributions": 1743,
   "contributors": [
     {
       "name": "redleafnew",
@@ -177,6 +177,13 @@
       "contributions": 2,
       "avatar": "avatars/passingdragon.png",
       "url": "https://github.com/passingdragon"
+    },
+    {
+      "name": "wyih",
+      "github": "wyih",
+      "contributions": 2,
+      "avatar": "avatars/wyih.png",
+      "url": "https://github.com/wyih"
     },
     {
       "name": "xsree",
