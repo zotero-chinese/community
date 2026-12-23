@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese",
-  "generatedAt": "2026-12-22",
-  "totalContributions": 3241,
+  "generatedAt": "2026-12-23",
+  "totalContributions": 3243,
   "contributors": [
     {
       "name": "redleafnew",
@@ -34,7 +34,7 @@
     {
       "name": "l0o0",
       "github": "l0o0",
-      "contributions": 340,
+      "contributions": 341,
       "avatar": "avatars/l0o0.png",
       "url": "https://github.com/l0o0"
     },
@@ -1115,6 +1115,13 @@
       "contributions": 1,
       "avatar": "avatars/xjtusjtu.png",
       "url": "https://github.com/xjtusjtu"
+    },
+    {
+      "name": "yangkaiHandsome",
+      "github": "yangkaiHandsome",
+      "contributions": 1,
+      "avatar": "avatars/yangkaiHandsome.png",
+      "url": "https://github.com/yangkaiHandsome"
     },
     {
       "name": "yhmtsai",
