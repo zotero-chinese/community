@@ -1,7 +1,7 @@
 {
   "repo": "zotero-chinese",
-  "generatedAt": "2026-12-24",
-  "totalContributions": 3244,
+  "generatedAt": "2026-12-25",
+  "totalContributions": 3247,
   "contributors": [
     {
       "name": "redleafnew",
@@ -34,7 +34,7 @@
     {
       "name": "l0o0",
       "github": "l0o0",
-      "contributions": 342,
+      "contributions": 343,
       "avatar": "avatars/l0o0.png",
       "url": "https://github.com/l0o0"
     },
@@ -725,6 +725,13 @@
       "url": "https://github.com/ZMAlt"
     },
     {
+      "name": "ZakeryZhu",
+      "github": "ZakeryZhu",
+      "contributions": 1,
+      "avatar": "avatars/ZakeryZhu.png",
+      "url": "https://github.com/ZakeryZhu"
+    },
+    {
       "name": "Zerlinaz",
       "github": "Zerlinaz",
       "contributions": 1,
@@ -863,6 +870,13 @@
       "contributions": 1,
       "avatar": "avatars/guaguastandup.png",
       "url": "https://github.com/guaguastandup"
+    },
+    {
+      "name": "haitaibaobaobao-sketch",
+      "github": "haitaibaobaobao-sketch",
+      "contributions": 1,
+      "avatar": "avatars/haitaibaobaobao-sketch.png",
+      "url": "https://github.com/haitaibaobaobao-sketch"
     },
     {
       "name": "j-cyoung",
